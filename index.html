@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>FC Simulator Core</title>
+    <!-- 外部资源引入 -->
+    <script src="./jsnes.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- 主容器：横向布局 -->
+    <div class="main-container">
+        <!-- 左侧方向键面板 -->
+        <div class="control-panel">
+            <div class="control-label">方向键</div>
+            <div class="d-pad">
+                <button class="d-btn btn-up">↑</button>
+                <button class="d-btn btn-left">←</button>
+                <button class="d-btn btn-center"></button>
+                <button class="d-btn btn-right">→</button>
+                <button class="d-btn btn-down">↓</button>
+            </div>
+        </div>
+
+        <!-- 中间游戏画面面板 -->
+        <div class="screen-panel">
+            <div id="nes-screen"></div>
+            <div class="game-info">超级马里奥 - FC模拟器</div>
+        </div>
+
+        <!-- 右侧动作键面板 -->
+        <div class="control-panel">
+            <div class="control-label">动作键</div>
+            <div class="action-buttons">
+                <button class="a-btn btn-a">A</button>
+                <button class="a-btn btn-b">B</button>
+                <button class="a-btn btn-select">SELECT</button>
+                <button class="a-btn btn-start">START</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部状态信息 -->
+    <div id="status-msg">模拟器就绪 | 等待按键指令</div>
+
+    <!-- 外部脚本引入 -->
+    <script src="./core.js"></script>
+    <script src="./main.js"></script>
+</body>
+</html>
